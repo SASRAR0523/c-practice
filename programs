@@ -1310,3 +1310,14 @@ int main() {
 
     return 0;
 }
+
+// Addition progran in c++
+
+#include <iostream>
+using namespace std;
+int main() {
+  int a = 2;
+  int b = a;
+  int c = b + 2;
+  cout << c;
+}
