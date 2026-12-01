@@ -1321,3 +1321,21 @@ int main() {
   int c = b + 2;
   cout << c;
 }
+
+// it is the program that performs basic arithmetic operations on two integer variables (x and y).
+
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    int x = 5;
+    int y = 2;
+
+    int sum_of_xy = x + y;
+    int difference_of_xy = x - y;
+    int floor_quotient_of_xy = x / y;
+    int product_of_xy = x * y;
+    int remainder_of_xy = x % y;
+
+    double x_to_power_of_y = pow(x, y);
+}
