@@ -1339,3 +1339,8 @@ int main() {
 
     double x_to_power_of_y = pow(x, y);
 }
+
+# Using an assignment operator, output the remainder when length is divided by 3.
+
+
+
