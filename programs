@@ -1342,5 +1342,18 @@ int main() {
 
 # Using an assignment operator, output the remainder when length is divided by 3.
 
+# Similar to how we give multiple outputs, we can also take multiple inputs using the extraction operator(>>).
 
+#include <iostream>
+using namespace std;
+
+int main() {
+    int a, b, c;
+
+    cin >> a >> b >> c;
+
+    cout << a + b + c << endl;
+
+    return 0;
+}
 
