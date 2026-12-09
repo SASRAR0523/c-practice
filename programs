@@ -1374,3 +1374,24 @@ int main() {
 
     return 0;
 }
+
+// Fix the curly braces to solve the problem. The two output statements after if need to be in one block of code using curly brackets.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age;
+    cin >> age;
+
+    if (age < 18) {
+        cout << "Not old enough to vote. ";
+        cout << "Wait for " << 18 - age << " years";
+    }
+    else {
+        cout << "Old enough to vote!";
+    }
+
+    return 0;
+}
+
