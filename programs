@@ -1408,4 +1408,25 @@ int main()
     cout<<arr[5];             // this position of array does not exist because position ranges from 0 to (length of array)-1   
 }
 
+// Corrected the conditional statement to check whether a number is greater than 5 using the if-else statement.
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+    cin >> n;
+
+    if (n > 5)
+    {
+        cout << "the number is greater than 5";
+    }
+    else
+    {
+        cout << "the number is smaller than or equal to 5";
+    }
+
+    return 0;
+}
 
