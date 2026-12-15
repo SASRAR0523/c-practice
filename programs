@@ -1430,3 +1430,17 @@ int main()
     return 0;
 }
 
+// Write a program which does the following
+// Create an Array of the first 5 positive integers
+// Once the array is define - output "Done" to the console.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int num[3] = {1, 100, 200};
+
+    cout << num[2];
+
+    return 0;
+}
