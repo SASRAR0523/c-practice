@@ -1458,3 +1458,22 @@ int main() {
 
     return 0;
 }
+
+// A company wants to store initial information about a device, such as its name and year of manufacture, before adding it to the system.
+// They decide to use a structure to keep these values grouped and declare the structure variable at the start of the program with known data.
+
+#include <stdio.h>
+
+struct Device {
+    char name[50];
+    int year;
+};
+
+int main() {
+    struct Device d = {"Laptop", 2024};
+
+    printf("Device Name: %s\n", d.name);
+    printf("Year of Manufacture: %d\n", d.year);
+
+    return 0;
+}
