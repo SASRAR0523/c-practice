@@ -1494,3 +1494,19 @@ int main() {
 
     return 0;
 }
+
+// Write a C++ program using a do-while loop to print the integers from 0 to 5, each on a new line.
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    int i = 0;
+
+    do {
+        cout << i << endl;
+        i++;
+    } while (i < 6);
+
+    return 0;
+    }
