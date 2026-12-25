@@ -1510,3 +1510,19 @@ int main() {
 
     return 0;
     }
+
+// Define a function `greet` that takes a `string` **parameter** (`name`), and call it from `main()` by passing `"Alice"` as the **argument**.
+
+#include <iostream>
+#include <string>
+using namespace std;
+
+void greet(string name) {
+    cout << "Hello, " << name;
+}
+
+int main() {
+    greet("Alice");
+
+    return 0;
+}
