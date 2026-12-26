@@ -1526,3 +1526,23 @@ int main() {
 
     return 0;
 }
+
+// Declare a global integer globalVar = 10 and a function displayScopes() containing a local integer localVar = 20.
+// Print both localVar and globalVar inside displayScopes(), then call displayScopes() from main().
+
+#include <iostream>
+using namespace std;
+
+int globalVar = 10;
+
+void displayScopes() {
+    int localVar = 20;
+    cout << localVar << endl;
+    cout << globalVar << endl;
+}
+
+int main() {
+    displayScopes();
+    return 0;
+}
+
